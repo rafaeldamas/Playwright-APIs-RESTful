@@ -1,0 +1,27 @@
+meta {
+  name: Criar link encurtado
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3333/api/links
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMDFLN1FaNFFDR0hXQVQ3Wk5LTjNFQzMwNk0iLCJleHAiOjE3NjA3NTQxODgsImlhdCI6MTc2MDY2Nzc4OH0.j0l1ynCU2SVtIdGAxuKgPqu53bI2Qunm-KzLEUYkQRA
+}
+
+body:json {
+  {
+    "original_url": "https://www.exemplo.com/uma-url-muito-longa-que-precisa-ser-encurtada",
+    "title": "Exemplo de Site"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

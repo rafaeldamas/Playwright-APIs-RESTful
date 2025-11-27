@@ -1,0 +1,15 @@
+meta {
+  name: Acessar link encurtado
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:3333/api/abc12
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
